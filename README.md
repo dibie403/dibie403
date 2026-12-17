@@ -2,16 +2,16 @@
 
 <img src="assets/profile-banner.png" alt="Full-Stack Developer" width="100%"/>
 
-<h1>Hi 👋, I'm [Your Name]</h1>
+<h1>Hi 👋, I'm Dibie Emmanuel</h1>
 
-<a href="https://github.com/[your-username]">
+<a href="https://github.com/dibie403">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=34F0BD&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Python+%7C+Flask+%7C+React;I+build+web+apps+people+actually+use;Open+to+collaboration+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=[your-username]&label=Profile+views&color=0e75b6&style=flat)
-![Followers](https://img.shields.io/github/followers/[your-username]?style=flat&logo=github&label=Followers)
+![Profile Views](https://komarev.com/ghpvc/?username=dibie403&label=Profile+views&color=0e75b6&style=flat)
+![Followers](https://img.shields.io/github/followers/[dibie403?style=flat&logo=github&label=Followers)
 
 </div>
 
@@ -19,13 +19,13 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 [Your course / school / role, e.g. "Student at FUNAAB" or "Software developer"]
+- 🎓 Student at FUNAAB /Full-Stack Developer
 - 🔭 I build **full-stack web applications** with Python, Flask, PostgreSQL and React
 - 🌱 Currently learning: **[what you're learning, e.g. Django, TypeScript, DevOps]**
 - 💬 Ask me about: **Flask, databases, authentication, building real-world apps**
 - 🤝 Open to **collaborations, internships and freelance projects**
-- 📍 Based in **[Your City, Country]**
-- ⚡ Fun fact: **[something about you]**
+- 📍 Based in **[NIGERIA]**
+  
 
 ---
 
