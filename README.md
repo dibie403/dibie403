@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="Full-Stack Developer" width="100%"/>
+<img src="profile-banner.png" alt="Full-Stack Developer" width="100%"/>
 
 <h1>Hi 👋, I'm Dibie Emmanuel</h1>
 
